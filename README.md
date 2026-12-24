@@ -1,110 +1,91 @@
-### Hola <img src="https://raw.githubusercontent.com/parth-27/parth-27/master/Hi.gif" width="30px"> Soy Anthony Daniel Briones Vargas
+<div align="center">
 
-## Estudiante de  <Ingeniería en Sistemas />
+# Hola, soy Daniel Briones 👋
 
-Estudiante proactivo y entusiasta de Ingeniería en Sistemas de Información, con una sólida base en desarrollo de software y gestión de bases de datos. Motivado por aplicar conocimientos teóricos en entornos prácticos y aprender de profesionales del sector. Destaco por mi orientación al trabajo en equipo, autonomía, capacidad de adaptación y resolución de problemas. Busco aportar valor con dedicación y compromiso mientras fortalezco mi experiencia profesional en el área de TI.
+### Ingeniero en sistemas · Desarrollador full stack · Costa Rica
 
-## 👔 Experiencia
-### 🔗 [Sistema de inventario](https://github.com/SistemaInventarioTienda/SistemaInventarioTienda) / Tienda Zair y Snayder
-Desarrollé junto a 3 compañeros un sistema de control de inventario para la tienda Zair y Snayder. El proyecto constaba de un proceso de 3 semetres, donde aplicamos SCRUM para levantar requerimientos, desarrollar módulos y realizar pruebas. Entregamos todas las funcionalidades solicitadas.
-#### 🧩 Módulos del sistema
-* Usuarios
-* Clientes
-* Proveedores
-* Productos
-* Categorías
-* Crédito
-* Ventas
-* Compras
-* Reportes (PDF y Excel)
-* Transacciones
-* Cierre de caja
+Creo aplicaciones web y herramientas que facilitan el trabajo de las personas.
 
-#### 💻 Tecnologías
-<div >
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/css.png" alt="CSS" title="CSS"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" alt="React" title="React"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/node_js.png" alt="Node.js" title="Node.js"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/express.png" alt="Express" title="Express"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/electron.png" alt="Electron" title="Electron"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postman.png" alt="Postman" title="Postman"/></code>
+[![Portafolio](https://img.shields.io/badge/Portafolio-danielbv.dev-B91C1C?style=for-the-badge&logo=astro&logoColor=white)](https://www.danielbv.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/danielbrionesv/)
+[![Correo](https://img.shields.io/badge/Correo-Escríbeme-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@danielbv.dev)
+
 </div>
 
-#### 👥 Colaboradores
-[Aaron Matarrita](https://github.com/AaronMatarrita), [Daniel Briones](https://github.com/A-BrionesVargas), [Josue Porras](https://github.com/JosuePorras), [Yeiler Montes](https://github.com/YeilerMR)
+---
 
-## 📚 Educación
-### Universidad Nacional de Costa Rica
-* **Diplomado en Programación de Aplicaciones Informáticas**, obtenido en noviembre del 2024.
-* **Bachillerato en Ingeniería en Sistemas de Información**, en proceso.
+## 👨‍💻 Sobre mí
 
+Soy desarrollador full stack en **Orlando Caterers & Commissary**, donde trabajo en aplicaciones web, herramientas administrativas y soluciones para procesos de licencias. Me interesa crear soluciones útiles, desde plataformas de reservas hasta herramientas de visión computacional.
 
-## 🛠️ Habilidades
-### Backend
-<div>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/node_js.png" alt="Node.js" title="Node.js"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/express.png" alt="Express" title="Express"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png" alt="Java" title="Java"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c.png" alt="C" title="C"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c++.png" alt="C++" title="C++"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c%23.png" alt="C#" title="C#"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" title="Python"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/php.png" alt="php" title="php"/></code>
+Actualmente curso la **Licenciatura en Informática** en la Universidad Nacional de Costa Rica y finalizo mi proyecto de graduación sobre detección de excesos de velocidad en video.
+
+## 🚀 Proyectos destacados
+
+### 🚗 Detección de excesos de velocidad
+
+Prueba de concepto que detecta y sigue vehículos en videos, estima su velocidad y genera evidencia de los excesos confirmados.
+
+`Python` `OpenCV` `YOLO` `NumPy` `PyTorch` `SQLite`
+
+### 🌴 [CaribeXperience CR](https://caribexperiencecr.com/)
+
+Plataforma de tours por el Caribe de Costa Rica, con reservas y un panel para administrar tours y reservas.
+
+`Next.js` `TypeScript` `PostgreSQL` `Tailwind CSS` `Node.js`
+
+### 🧰 [Dev Tools](https://dev-tools.danielbv.dev/) · [Código](https://github.com/A-BrionesVargas/dev-tools)
+
+Colección de herramientas para tareas cotidianas, como formatear y comparar JSON o generar textos de prueba.
+
+`Astro` `TypeScript` `CSS`
+
+### 📦 [Sistema Inventario Tienda](https://github.com/SistemaInventarioTienda/SistemaInventarioTienda)
+
+Aplicación local desarrollada en equipo para gestionar el inventario de una tienda de zapatos.
+
+`React` `Node.js` `Electron` `MySQL` `CSS` `Bootstrap`
+
+## 💼 Experiencia
+
+**Full-Stack Developer** · Orlando Caterers & Commissary<br>
+<sub>Noviembre de 2025 — actualidad</sub>
+
+Desarrollo y mantenimiento del sitio de la empresa y de Licensing App, incluidos Florida Food Permit y Florida Food License. Trabajo en frontend, backend, bases de datos y gestión de usuarios; también desarrollé una extensión que autocompleta formularios gubernamentales.
+
+**Pasante de desarrollo** · Orlando Caterers & Commissary<br>
+<sub>Julio de 2025 — noviembre de 2025</sub>
+
+Colaboré en aplicaciones web y en el inicio de Licensing App, con funcionalidades de inicio de sesión y gestión de clientes y administradores.
+
+## 🛠️ Tecnologías y herramientas
+
+**Lenguajes**<br>
+TypeScript · JavaScript · Python · PHP · Java · C · C++ · C# · HTML · CSS
+
+**Frameworks y bibliotecas**<br>
+Astro · React · Next.js · Node.js · Express · Django · Laravel · Electron · Tailwind CSS
+
+**Datos y visión computacional**<br>
+PostgreSQL · MySQL · SQLite · SQL Server · OpenCV · YOLO · NumPy · PyTorch
+
+**Herramientas**<br>
+Git · GitHub · Visual Studio Code · Postman · Jira
+
+## 🎓 Formación
+
+**Universidad Nacional de Costa Rica**
+
+- **Licenciatura en Informática con énfasis en Sistemas de Información** — en curso; pendiente de concluir el proyecto de graduación.
+- **Bachillerato en Ingeniería en Sistemas de Información** — obtenido en mayo de 2026.
+- **Diplomado en Aplicaciones Informáticas** — obtenido en noviembre de 2024.
+
+---
+
+<div align="center">
+
+¿Tienes un proyecto en mente? [Hablemos](mailto:contact@danielbv.dev).
+
+[![Racha de contribuciones de GitHub](https://streak-stats.demolab.com?user=A-BrionesVargas&theme=dark&hide_border=true&locale=es)](https://git.io/streak-stats)
+
 </div>
-
-### Frontend
-<div >
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/html.png" alt="HTML" title="HTML"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/css.png" alt="CSS" title="CSS"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png" alt="JavaScript" title="JavaScript"/></code>
-</div>
-
-### Frameworks
-<div >
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" alt="React" title="React"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/django.png" alt="Django" title="Django"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/laravel.png" alt="Laravel" title="Laravel"/></code>
-  <code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/electron.png" alt="Electron" title="Electron"/></code>
-</div>
-
-### Bases de Datos
-<div >
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mysql.png" alt="MySQL" title="MySQL"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/sqlite.png" alt="SQLite" title="SQLite"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mssql.png" alt="MSSQL" title="MSSQL"/></code>
-</div>
-
-### Herramientas
-<div >
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" alt="Git" title="Git"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/github.png" alt="GitHub" title="GitHub"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/visual_studio_code.png" alt="Visual Studio Code" title="Visual Studio Code"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/postman.png" alt="Postman" title="Postman"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/jira.png" alt="Jira" title="Jira"/></code>
-</div>
-<br>
-
-# 📈  Estadísticas:
-
-[![](https://streak-stats.demolab.com?user=A-BrionesVargas&theme=dark&hide_border=true&locale=es)](https://git.io/streak-stats)
-
-## 
-<h1 align="center">
-✨ Contáctame ✨
-
-<p align="center">
-  <br/>
-  <a href="https://www.linkedin.com/in/danielbrionesv">
-    <img alt="Static Badge" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=flat-square&logo=linkedin&logoColor=white">
-  </a>
-  
-  <a href="https://github.com/A-BrionesVargas">
-    <img alt="Static Badge" src="https://img.shields.io/badge/Github-%230A0A0A.svg?&style=flat-square&logo=Github&logoColor=white">  
-  </a>
-
-  <a href="https://www.danielbv.dev/">
-	<img alt="Static Badge" src="https://img.shields.io/badge/danielbv.dev-hsl(358%2C%2080%25%2C%2049%25)?label=%F0%9F%8C%90&labelColor=hsl(358%2C%2080%25%2C%2049%25)">
-  </a>
-
-</p>
-</h1>
