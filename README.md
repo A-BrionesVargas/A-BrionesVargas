@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Daniel Briones 👋
+# Hola, soy Daniel Briones
 
 ### Ingeniero en sistemas · Desarrollador full stack · Costa Rica
 
@@ -14,39 +14,39 @@ Creo aplicaciones web y herramientas que facilitan el trabajo de las personas.
 
 ---
 
-## 👨‍💻 Sobre mí
+## <img src="assets/icons/perfil.svg" width="24" height="24" alt=""> Sobre mí
 
 Soy desarrollador full stack en **Orlando Caterers & Commissary**, donde trabajo en aplicaciones web, herramientas administrativas y soluciones para procesos de licencias. Me interesa crear soluciones útiles, desde plataformas de reservas hasta herramientas de visión computacional.
 
 Actualmente curso la **Licenciatura en Informática** en la Universidad Nacional de Costa Rica y finalizo mi proyecto de graduación sobre detección de excesos de velocidad en video.
 
-## 🚀 Proyectos destacados
+## <img src="assets/icons/proyectos.svg" width="24" height="24" alt=""> Proyectos destacados
 
-### 🚗 Detección de excesos de velocidad
+### <img src="assets/icons/velocidad.svg" width="24" height="24" alt=""> Detección de excesos de velocidad
 
 Prueba de concepto que detecta y sigue vehículos en videos, estima su velocidad y genera evidencia de los excesos confirmados.
 
 `Python` `OpenCV` `YOLO` `NumPy` `PyTorch` `SQLite`
 
-### 🌴 [CaribeXperience CR](https://caribexperiencecr.com/)
+### <img src="assets/icons/viajes.svg" width="24" height="24" alt=""> [CaribeXperience CR](https://caribexperiencecr.com/)
 
 Plataforma de tours por el Caribe de Costa Rica, con reservas y un panel para administrar tours y reservas.
 
 `Next.js` `TypeScript` `PostgreSQL` `Tailwind CSS` `Node.js`
 
-### 🧰 [Dev Tools](https://dev-tools.danielbv.dev/) · [Código](https://github.com/A-BrionesVargas/dev-tools)
+### <img src="assets/icons/herramientas.svg" width="24" height="24" alt=""> [Dev Tools](https://dev-tools.danielbv.dev/) · [Código](https://github.com/A-BrionesVargas/dev-tools)
 
 Colección de herramientas para tareas cotidianas, como formatear y comparar JSON o generar textos de prueba.
 
 `Astro` `TypeScript` `CSS`
 
-### 📦 [Sistema Inventario Tienda](https://github.com/SistemaInventarioTienda/SistemaInventarioTienda)
+### <img src="assets/icons/inventario.svg" width="24" height="24" alt=""> [Sistema Inventario Tienda](https://github.com/SistemaInventarioTienda/SistemaInventarioTienda)
 
 Aplicación local desarrollada en equipo para gestionar el inventario de una tienda de zapatos.
 
 `React` `Node.js` `Electron` `MySQL` `CSS` `Bootstrap`
 
-## 💼 Experiencia
+## <img src="assets/icons/experiencia.svg" width="24" height="24" alt=""> Experiencia
 
 **Full-Stack Developer** · Orlando Caterers & Commissary<br>
 <sub>Noviembre de 2025 — actualidad</sub>
@@ -58,7 +58,7 @@ Desarrollo y mantenimiento del sitio de la empresa y de Licensing App, incluidos
 
 Colaboré en aplicaciones web y en el inicio de Licensing App, con funcionalidades de inicio de sesión y gestión de clientes y administradores.
 
-## 🛠️ Tecnologías y herramientas
+## <img src="assets/icons/codigo.svg" width="24" height="24" alt=""> Tecnologías y herramientas
 
 **Lenguajes**<br>
 TypeScript · JavaScript · Python · PHP · Java · C · C++ · C# · HTML · CSS
@@ -72,7 +72,7 @@ PostgreSQL · MySQL · SQLite · SQL Server · OpenCV · YOLO · NumPy · PyTorc
 **Herramientas**<br>
 Git · GitHub · Visual Studio Code · Postman · Jira
 
-## 🎓 Formación
+## <img src="assets/icons/formacion.svg" width="24" height="24" alt=""> Formación
 
 **Universidad Nacional de Costa Rica**
 
